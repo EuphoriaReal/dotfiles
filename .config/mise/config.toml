@@ -1,0 +1,8 @@
+[tools]
+gradle = "9"
+java = "temurin-26"
+maven = "3"
+node = "22"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node"]

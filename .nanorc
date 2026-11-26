@@ -1,0 +1,16 @@
+# Options de nano, lues à chaque lancement : en tapant `nano`, mais aussi quand
+# git (message de commit), crontab -e ou sudoedit ouvrent l'éditeur.
+# (Remplace l'ancien alias nano="nano -Scim --tabsize=2 --fill=-2" du .zshrc)
+
+# -S : coupe visuellement les lignes trop longues au lieu de défiler horizontalement
+set softwrap
+# -c : affiche en permanence la ligne et la colonne du curseur
+set constantshow
+# -i : une nouvelle ligne reprend l'indentation de la précédente
+set autoindent
+# -m : clic pour placer le curseur, molette pour défiler
+set mouse
+# Tabulation affichée sur 2 colonnes
+set tabsize 2
+# Justification (Ctrl+J) à 2 colonnes du bord de la fenêtre
+set fill -2

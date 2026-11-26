@@ -1,0 +1,63 @@
+[credential]
+	credentialStore = secretservice
+	helper = 
+	helper = /usr/local/bin/git-credential-manager
+[credential "https://dev.azure.com"]
+	useHttpPath = true
+[alias]
+    fpush = push --force-with-lease
+	push = push --progress
+[branch]
+    sort = -committerdate
+[column]
+    ui = always
+[commit]
+    cleanup = whitespace
+[core]
+    autocrlf = input
+    longpaths = true
+    fsmonitor = true
+    pager = delta
+    eol = lf
+[delta]
+    navigate = true
+    light = false
+    syntax-theme = Dracula
+[diff]
+    algorithm = histogram
+    colorMoved = default
+    tool = difftastic
+[difftool]
+    prompt = false
+[difftool "difftastic"]
+    cmd = difft "$LOCAL" "$REMOTE"
+[fetch]
+    fsckObjects = true
+[help]
+    autocorrect = 10
+[http]
+    postBuffer = 2147483648
+[interactive]
+    diffFilter = delta --color-only
+[merge]
+  conflictStyle = zdiff3
+[pager]
+    difftool = true
+[pull]
+    rebase = false
+[push]
+    default = current
+    autoSetupRemote = true
+[receive]
+    fsckObjects = true
+[rerere]
+    enabled = true
+    autoUpdate = true
+[tag]
+    sort = taggerdate
+    forceSignAnnotated = true
+[transfer]
+    fsckObjects = true
+# Identité et forges personnelles : fichier local non versionné
+[include]
+	path = ~/.gitconfig.local
